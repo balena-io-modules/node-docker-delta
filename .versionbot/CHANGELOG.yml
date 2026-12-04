@@ -1,4 +1,17 @@
 - commits:
+    - subject: Update alpine Docker digest to 00bf191
+      hash: b6dbe894104dcaea3a2127cc0f178ebac9427ef4
+      body: |
+        Update alpine
+      footer:
+        Change-type: patch
+        change-type: patch
+      author: balena-renovate[bot]
+      nested: []
+  version: 5.0.45
+  title: ""
+  date: 2026-12-04T03:05:58.416Z
+- commits:
     - subject: Update dependency @types/node to v22.20.7
       hash: 96993bb0670aec36c08f1a78ed857a4d831d5832
       body: |
