@@ -1,6 +1,6 @@
 {
   "name": "docker-delta",
-  "version": "5.0.49",
+  "version": "5.0.50",
   "description": "Generate binary filesystem diffs between docker images to speed up distribution",
   "type": "module",
   "main": "out/docker-delta.js",
@@ -42,6 +42,6 @@
     "dockerode": "^4.0.9 || ^5.0.0"
   },
   "versionist": {
-    "publishedAt": "2026-12-13T12:07:38.683Z"
+    "publishedAt": "2026-12-16T03:04:55.731Z"
   }
 }
